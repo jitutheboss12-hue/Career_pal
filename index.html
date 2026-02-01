@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerPal | University to Industry Career Bridge</title>
+
+<style>
+/* ===== BASE ===== */
+body {
+margin: 0;
+font-family: "Segoe UI", Arial, sans-serif;
+background: #f5f7fa;
+color: #333;
+}
+h1,h2,h3 { color:#1e3c72; }
+section { padding: 50px 20px; max-width: 1200px; margin:auto; }
+
+/* ===== HEADER ===== */
+header {
+background: linear-gradient(135deg,#1e3c72,#2a5298);
+color:#fff;
+padding:60px 20px;
+text-align:center;
+}
+header p { max-width:700px; margin:auto; }
+
+/* ===== BUTTON ===== */
+.btn {
+display:inline-block;
+padding:12px 26px;
+margin-top:15px;
+background:#2a5298;
+color:#fff;
+text-decoration:none;
+border-radius:6px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+}
+.card {
+background:#fff;
+padding:22px;
+border-radius:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* ===== TABLE ===== */
+table {
+width:100%;
+border-collapse:collapse;
+background:#fff;
+}
+th,td {
+border:1px solid #ddd;
+padding:14px;
+text-align:center;
+}
+th {
+background:#2a5298;
+color:#fff;
+}
+
+/* ===== FILTER ===== */
+select {
+padding:10px;
+margin:10px 0;
+width:100%;
+}
+
+/* ===== FOOTER ===== */
+footer {
+background:#1e3c72;
+color:#fff;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+<h1>CareerPal</h1>
+<p>A National Career Platform linking Universities, Industries, Students & Skill Providers
+— enabling low-cost hiring and fast employment for non-tech graduates.</p>
+<a href="#layers" class="btn">Explore Career Ecosystem</a>
+</header>
+
+<!-- ================= LAYERED ECOSYSTEM ================= -->
+<section id="layers">
+<h2>🔗 4-Layer Career Ecosystem</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎓 Universities</h3>
+<p>Degree-based talent supply</p>
+<ul>
+<li>Central Universities</li>
+<li>State Universities</li>
+<li>Open Universities (IGNOU)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🏭 Industries</h3>
+<p>Demand-driven employment</p>
+<ul>
+<li>Banking & Operations</li>
+<li>Logistics & Delivery</li>
+<li>Healthcare Admin</li>
+<li>EdTech & SaaS</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🛠 Skill Providers</h3>
+<p>Job-oriented training</p>
+<ul>
+<li>NSDC Partners</li>
+<li>Private Skill Firms</li>
+<li>Online Platforms</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>👩‍🎓 Students</h3>
+<p>Non-Tech Job Seekers</p>
+<ul>
+<li>BA / BCom / BSc</li>
+<li>Any Graduate</li>
+<li>Freshers & Re-skillers</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- ================= UNIVERSITY → INDUSTRY ================= -->
+<section>
+<h2>🎓 University → Industry Mapping</h2>
+
+<table>
+<tr>
+<th>Degree</th>
+<th>Suitable Industries</th>
+<th>Entry Roles</th>
+</tr>
+<tr>
+<td>BA</td>
+<td>HR, Admin, Sales</td>
+<td>HR Exec, Coordinator</td>
+</tr>
+<tr>
+<td>BCom</td>
+<td>Banking, MIS, Ops</td>
+<td>MIS Exec, Ops Exec</td>
+</tr>
+<tr>
+<td>BSc</td>
+<td>Healthcare, QA</td>
+<td>Admin, Analyst</td>
+</tr>
+<tr>
+<td>Any Graduate</td>
+<td>Gig & Platform Jobs</td>
+<td>Delivery, Support</td>
+</tr>
+</table>
+</section>
+
+<!-- ================= INDUSTRY DEMAND ================= -->
+<section>
+<h2>🏭 Industry Demand & Cheap Hiring Model</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚚 Logistics (Uber/Ola Model)</h3>
+<p><b>Roles:</b> Delivery Partner, Ops Support</p>
+<p><b>Hiring Cost:</b> Low (Pay per task)</p>
+<p><b>Skills:</b> App usage, coordination</p>
+</div>
+
+<div class="card">
+<h3>🏦 Banking Operations</h3>
+<p><b>Roles:</b> KYC Exec, MIS Exec</p>
+<p><b>Skills:</b> Excel, Documentation</p>
+<p><b>Model:</b> Contract hiring</p>
+</div>
+
+<div class="card">
+<h3>🏥 Healthcare Admin</h3>
+<p><b>Roles:</b> Front Desk, Records</p>
+<p><b>Skills:</b> MS Office, Communication</p>
+</div>
+
+</div>
+</section>
+
+<!-- ================= SKILL UPGRADATION ================= -->
+<section>
+<h2>🛠 Skill Upgradation Courses</h2>
+
+<select id="skillFilter" onchange="filterSkills()">
+<option value="all">Select Target Industry</option>
+<option value="banking">Banking</option>
+<option value="logistics">Logistics</option>
+<option value="healthcare">Healthcare</option>
+<option value="gig">Gig Economy</option>
+</select>
+
+<div class="cards" id="skillCards">
+
+<div class="card banking">
+<h3>📊 Excel & MIS</h3>
+<p>Provider: NSDC / Online Platforms</p>
+<p>Outcome: Banking Ops Jobs</p>
+</div>
+
+<div class="card logistics">
+<h3>📦 Logistics Operations</h3>
+<p>Provider: Logistics SSC</p>
+<p>Outcome: Ops & Delivery Jobs</p>
+</div>
+
+<div class="card healthcare">
+<h3>🏥 Hospital Admin</h3>
+<p>Provider: Healthcare SSC</p>
+<p>Outcome: Admin Jobs</p>
+</div>
+
+<div class="card gig">
+<h3>📱 Platform Work Skills</h3>
+<p>Provider: Private Trainers</p>
+<p>Outcome: Uber/Ola/Gig Jobs</p>
+</div>
+
+</div>
+</section>
+
+<!-- ================= SECURITY & TRUST ================= -->
+<section>
+<h2>🔒 Security, Trust & Fair Use</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🔐 Data Protection</h3>
+<p>No sensitive data stored</p>
+<p>HTTPS enforced</p>
+</div>
+
+<div class="card">
+<h3>⚖ Fair Hiring</h3>
+<p>No placement guarantee claims</p>
+<p>Transparent wage display</p>
+</div>
+
+<div class="card">
+<h3>🧾 Verification</h3>
+<p>Skill provider listing approval</p>
+<p>Industry identity check</p>
+</div>
+
+</div>
+</section>
+
+<!-- ================= STUDENT JOURNEY ================= -->
+<section>
+<h2>🚀 Student Employment Journey</h2>
+<ol>
+<li>Graduate from University</li>
+<li>Select Target Industry</li>
+<li>Identify Skill Gap</li>
+<li>Enroll in Short Course</li>
+<li>Get Gig / Contract / Entry Job</li>
+<li>Upskill → Better Pay</li>
+</ol>
+</section>
+
+<footer>
+<p>© 2026 CareerPal | India’s Non-Tech Career Infrastructure</p>
+</footer>
+
+<script>
+function filterSkills() {
+let value = document.getElementById("skillFilter").value;
+let cards = document.querySelectorAll("#skillCards .card");
+cards.forEach(c => {
+c.style.display = (value==="all" || c.classList.contains(value)) ? "block" : "none";
+});
+}
+</script>
+
+</body>
+</html>
